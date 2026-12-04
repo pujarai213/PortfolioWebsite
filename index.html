@@ -438,104 +438,7 @@
               <li><button type="button" class="pager-dot">2</button></li>
               <li><button type="button" class="pager-dot">3</button></li>
             </ol>
-            <div class="articles-grid">
-              <article class="article-card">
-                <h3 class="article-card__title">
-                  Multi-tenant websites in ASP.NET Core + Razor Pages
-                </h3>
-                <p class="article-card__desc">
-                  This article shows how to serve many branded sites from one
-                  codebase, using middleware to resolve the company on every
-                  request.
-                </p>
-                <div class="article-card__actions">
-                  <a href="#" class="read-more">Read more</a>
-                  <span class="round-btn round-btn--sm" aria-hidden="true"
-                    ><svg class="icon" viewBox="0 0 24 24">
-                      <path
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        d="M5 12h14M13 6l6 6-6 6"
-                      /></svg
-                  ></span>
-                </div>
-              </article>
-              <article class="article-card">
-                <h3 class="article-card__title">
-                  The simplest example of IHttpClientFactory + JSON data
-                </h3>
-                <p class="article-card__desc">
-                  This article presents a clean way to fetch remote JSON in
-                  Razor Pages using named clients and per-page PageModel
-                  loading.
-                </p>
-                <div class="article-card__actions">
-                  <a href="#" class="read-more">Read more</a>
-                  <span class="round-btn round-btn--sm" aria-hidden="true"
-                    ><svg class="icon" viewBox="0 0 24 24">
-                      <path
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        d="M5 12h14M13 6l6 6-6 6"
-                      /></svg
-                  ></span>
-                </div>
-              </article>
-              <article class="article-card">
-                <h3 class="article-card__title">
-                  Responsive UI + scroll effects with Tailwind CSS
-                </h3>
-                <p class="article-card__desc">
-                  A practical guide to building responsive navbars, hero
-                  sections and scroll animations using Tailwind and vanilla
-                  JavaScript.
-                </p>
-                <div class="article-card__actions">
-                  <a href="#" class="read-more">Read more</a>
-                  <span class="round-btn round-btn--sm" aria-hidden="true"
-                    ><svg class="icon" viewBox="0 0 24 24">
-                      <path
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        d="M5 12h14M13 6l6 6-6 6"
-                      /></svg
-                  ></span>
-                </div>
-              </article>
-              <article class="article-card">
-                <h3 class="article-card__title">
-                  Vanilla JS animations in a Razor Pages project
-                </h3>
-                <p class="article-card__desc">
-                  This article explains how to add smooth scroll-driven hero
-                  animations without any framework, keeping the page fast and
-                  simple.
-                </p>
-                <div class="article-card__actions">
-                  <a href="#" class="read-more">Read more</a>
-                  <span class="round-btn round-btn--sm" aria-hidden="true"
-                    ><svg class="icon" viewBox="0 0 24 24">
-                      <path
-                        fill="none"
-                        stroke="currentColor"
-                        stroke-width="2"
-                        stroke-linecap="round"
-                        stroke-linejoin="round"
-                        d="M5 12h14M13 6l6 6-6 6"
-                      /></svg
-                  ></span>
-                </div>
-              </article>
-            </div>
+            <div class="articles-grid" data-articles-grid></div>
           </div>
         </section>
       </main>
@@ -613,6 +516,8 @@
         </ul>
       </footer>
     </div>
+    <script src="js/articles-data.js"></script>
+    <script src="js/articles.js"></script>
     <script src="js/script.js"></script>
   </body>
 </html>
